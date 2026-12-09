@@ -8,7 +8,7 @@ Ajudar os membros da Proton a guardar segredos do jeito certo, para que nenhuma 
 
 ## O que tem aqui
 
-Páginas curtas, com exemplos, que explicam o que é um segredo, onde guardar esses valores no projeto, como impedir que eles entrem nos commits e o que fazer se algum vazar. A pasta `exemplo` tem um modelo de `.env.example` para copiar nos seus projetos.
+São páginas curtas, com exemplos, explicando o que é um segredo, onde guardar esses valores no projeto, como evitar que eles entrem nos commits e o que fazer se algum vazar. Na pasta exemplo tem um modelo de .env.example para você copiar nos seus projetos.
 
 ## Estrutura do repositório
 
@@ -34,35 +34,28 @@ guia-chaves-e-senhas/
 
 ## Como usar a documentação
 
-Leia as páginas na ordem do sumário. Cada uma leva poucos minutos e termina com o link para a próxima.
+O melhor é ler as páginas na ordem do sumário. Elas são rápidas e cada uma termina com o link para a próxima.
 
-Se você vai começar um projeto agora, use a página 03 como checklist: crie o `.gitignore` antes do primeiro commit e copie o `.env.example` da pasta `exemplo`.
+Se você está começando um projeto agora, use a página 03 como checklist: crie o .gitignore antes do primeiro commit e copie o .env.example da pasta exemplo.
 
 ## Como colaborar
 
-Quer corrigir alguma coisa ou adicionar uma página? Siga estes passos:
+Para corrigir alguma coisa ou adicionar uma página, atualize a main e crie uma branch nova:
 
-1. Atualize a `main` e crie uma branch para a sua mudança:
+```bash
+git checkout main
+git pull
+git checkout -b docs/nome-da-mudanca
+```
 
-   ```bash
-   git checkout main
-   git pull
-   git checkout -b docs/nome-da-mudanca
-   ```
+Faça commits pequenos, no padrão [Conventional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0/), em português e sem acento. Por exemplo: "docs: adiciona pagina sobre tokens do GitHub" ou "fix: corrige link quebrado no sumario".
 
-2. Faça commits pequenos, no padrão [Conventional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0/), em português e sem acentos:
+Quando terminar, envie a branch:
 
-   ```
-   docs: adiciona pagina sobre tokens do GitHub
-   fix: corrige link quebrado no sumario
-   ```
+```bash
+git push -u origin docs/nome-da-mudanca
+```
 
-3. Envie a branch e abra um Pull Request para a `main`, explicando o que mudou e por quê:
+Depois abra um Pull Request para a main contando o que mudou e por quê, e espere alguém da equipe revisar antes do merge.
 
-   ```bash
-   git push -u origin docs/nome-da-mudanca
-   ```
-
-4. Espere a revisão de outro membro antes do merge.
-
-Nos exemplos, use só valores obviamente falsos, como `sua_chave_aqui`. Nunca coloque uma chave de verdade, nem para testar.
+Nos exemplos, use só valores falsos, como sua_chave_aqui. Nunca coloque uma chave de verdade, nem para testar.
