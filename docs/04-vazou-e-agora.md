@@ -10,11 +10,11 @@ Faça isso antes de mexer no repositório. Robôs encontram chaves no GitHub em 
 
 ## 2. Atualize quem usa a chave
 
-Coloque a chave nova no seu `.env` e em todo lugar que usava a antiga: o `.env` dos colegas, o servidor e a plataforma de deploy. Mande a chave nova por um canal privado, nunca pelo repositório nem por grupo aberto.
+Coloque a chave nova no seu .env e em todo lugar que usava a antiga: o .env dos colegas, o servidor e a plataforma de deploy. Mande a chave nova por um canal privado, nunca pelo repositório nem por grupo aberto.
 
 ## 3. Por que apagar o arquivo não basta
 
-Apagar o `.env` ou fazer um commit tirando a chave do código não resolve. O Git guarda todas as versões, e a chave continua nos commits antigos. Qualquer pessoa consegue ver com:
+Apagar o .env ou fazer um commit tirando a chave do código não resolve. O Git guarda todas as versões, e a chave continua nos commits antigos. Qualquer pessoa consegue ver com:
 
 ```bash
 git log -p -- .env
@@ -24,7 +24,7 @@ Por isso a troca da chave vem primeiro. Limpar o histórico é trabalhoso e não
 
 ## 4. Arrume o repositório
 
-Tire o arquivo do controle do Git e confira o `.gitignore`, como explicado em [Ignorando o .env com o .gitignore](03-gitignore.md):
+Tire o arquivo do controle do Git e confira o .gitignore, como explicado em [Ignorando o .env com o .gitignore](03-gitignore.md):
 
 ```bash
 git rm --cached .env

@@ -1,6 +1,6 @@
 # Usando o arquivo .env
 
-O `.env` é um arquivo de texto que fica na raiz do projeto e guarda os valores sensíveis, um por linha, no formato `NOME=valor`. Ele existe só no seu computador e não vai para o GitHub.
+O .env é um arquivo de texto que fica na raiz do projeto e guarda os valores sensíveis, um por linha, no formato NOME=valor. Ele existe só no seu computador e não vai para o GitHub.
 
 ## Como é um .env
 
@@ -34,7 +34,7 @@ Assim o código pode ir para o GitHub tranquilo, porque nele só aparece o nome 
 
 ## Para que serve o .env.example
 
-Se o `.env` não vai para o repositório, como alguém que acabou de entrar no projeto sabe quais variáveis precisa criar? É para isso que existe o `.env.example`: uma cópia do `.env` só com os nomes, sem nenhum valor.
+Se o .env não vai para o repositório, como alguém que acabou de entrar no projeto sabe quais variáveis precisa criar? É para isso que existe o .env.example: uma cópia do .env só com os nomes, sem nenhum valor.
 
 ```
 API_KEY=
@@ -42,7 +42,7 @@ DB_USER=
 DB_PASSWORD=
 ```
 
-O `.env.example` vai para o GitHub. Quem clonar o projeto faz uma cópia dele com o nome `.env` e preenche com os próprios valores:
+O .env.example vai para o GitHub. Quem clonar o projeto faz uma cópia dele com o nome .env e preenche com os próprios valores:
 
 ```bash
 cp .env.example .env
