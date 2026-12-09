@@ -8,7 +8,7 @@ Ajudar os membros da Proton a guardar segredos do jeito certo, para que nenhuma 
 
 ## O que tem aqui
 
-Páginas curtas, com exemplos, que explicam o que é um segredo, onde guardar esses valores no projeto e como impedir que eles entrem nos commits. A pasta `exemplo` tem um modelo de `.env.example` para copiar nos seus projetos.
+Páginas curtas, com exemplos, que explicam o que é um segredo, onde guardar esses valores no projeto, como impedir que eles entrem nos commits e o que fazer se algum vazar. A pasta `exemplo` tem um modelo de `.env.example` para copiar nos seus projetos.
 
 ## Estrutura do repositório
 
@@ -17,7 +17,8 @@ guia-chaves-e-senhas/
 ├── docs/
 │   ├── 01-o-que-e-segredo.md
 │   ├── 02-usando-env.md
-│   └── 03-gitignore.md
+│   ├── 03-gitignore.md
+│   └── 04-vazou-e-agora.md
 ├── exemplo/
 │   └── .env.example
 ├── .gitignore
@@ -29,6 +30,7 @@ guia-chaves-e-senhas/
 1. [O que é um segredo](docs/01-o-que-e-segredo.md)
 2. [Usando o arquivo .env](docs/02-usando-env.md)
 3. [Ignorando o .env com o .gitignore](docs/03-gitignore.md)
+4. [Vazou uma chave. E agora?](docs/04-vazou-e-agora.md)
 
 ## Como usar a documentação
 
