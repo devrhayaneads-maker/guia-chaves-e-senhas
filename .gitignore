@@ -1,0 +1,16 @@
+# Variáveis de ambiente: o .env e suas variações nunca vão para o repositório.
+# O .env.example é a exceção, porque só tem os nomes das variáveis.
+.env
+.env.*
+!.env.example
+
+# Arquivos criados pelo sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Configurações pessoais do VS Code
+.vscode/
+
+# Arquivos de log
+*.log
