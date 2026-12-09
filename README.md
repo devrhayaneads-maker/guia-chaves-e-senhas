@@ -29,6 +29,7 @@ guia-chaves-e-senhas/
 1. [O que é um segredo](docs/01-o-que-e-segredo.md)
 2. [Usando o arquivo .env](docs/02-usando-env.md)
 3. [Ignorando o .env com o .gitignore](docs/03-gitignore.md)
+4. [Vazou uma chave. E agora?](docs/04-vazou-e-agora.md)
 
 ## Como usar a documentação
 
